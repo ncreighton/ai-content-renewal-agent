@@ -1,0 +1,102 @@
+/**
+ * React Dashboard Styles
+ */
+
+.aicra-dashboard {
+    padding: 20px 0;
+
+    &-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+
+        h2 {
+            margin: 0;
+        }
+    }
+
+    &-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 25px;
+        margin-top: 25px;
+    }
+}
+
+.aicra-chart {
+    padding: 20px 0;
+}
+
+.aicra-queue-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.aicra-queue-item {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    transition: all 0.2s;
+
+    &:hover {
+        border-color: #667eea;
+        box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+    }
+}
+
+.queue-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+
+    h4 {
+        margin: 0;
+        font-size: 16px;
+        flex: 1;
+    }
+}
+
+.queue-item-meta {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+
+    span {
+        margin-right: 15px;
+    }
+}
+
+.queue-item-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.aicra-empty-message {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+    font-style: italic;
+}
+
+// Dark mode support
+@media (prefers-color-scheme: dark) {
+    .aicra-queue-item {
+        background: #2d2d2d;
+        border-color: #444;
+
+        &:hover {
+            border-color: #667eea;
+        }
+    }
+
+    .queue-item-header h4 {
+        color: #e0e0e0;
+    }
+
+    .queue-item-meta {
+        color: #999;
+    }
+}
